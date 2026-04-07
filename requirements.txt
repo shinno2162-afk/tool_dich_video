@@ -1,0 +1,43 @@
+# Core
+customtkinter>=5.2.0
+Pillow>=10.0.0
+opencv-python>=4.8.0
+torchcodec
+omnivoice
+#colab đang dùng rồi
+#torch==2.8.0+cu128
+#torchaudio==2.8.0+cu128
+
+# STT
+faster-whisper>=1.0.0
+
+# Translation
+deep-translator>=1.11.0
+openai>=1.0.0
+google-generativeai>=0.5.0
+
+# TTS
+edge-tts>=6.1.9
+# OmniVoice - install from GitHub
+# pip install git+https://github.com/k2-fsa/OmniVoice.git
+
+# Audio processing
+soundfile>=0.12.1
+librosa>=0.10.1
+
+# Audio/Video
+ffmpeg-python>=0.2.0
+pydub>=0.25.1
+srt>=3.5.3
+
+# Voice separation (optional but recommended)
+demucs>=4.0.0
+
+# Utils
+requests>=2.31.0
+aiofiles>=23.0.0
+asyncio-throttle>=1.0.2
+
+# Web UI
+gradio>=4.0.0
+opencv-python>=4.8.0
